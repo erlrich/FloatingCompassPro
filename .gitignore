@@ -1,0 +1,20 @@
+# Prevent uploading core Python source code (Closed-Source / Commercial)
+*.py
+!__init__.py
+
+# Python / QGIS compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.swp
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Zip packages
+*.zip

@@ -1,0 +1,108 @@
+<div align="center">
+
+# 🧭 Floating Compass Pro `v1.0.2`
+
+### *Professional On-Screen Azimuth & Directional Planning Tool for QGIS*
+
+[![QGIS Version](https://img.shields.io/badge/QGIS-3.40%2B-2A363B?style=for-the-badge&logo=qgis&logoColor=white)](https://qgis.org)
+[![Plugin Version](https://img.shields.io/badge/Version-1.0.2-00F2FE?style=for-the-badge)](https://github.org/erlrich/FloatingCompassPro/releases)
+[![Author](https://img.shields.io/badge/Author-Achmad%20Amrulloh-1C2541?style=for-the-badge)](https://linkedin.com/in/achmad-amrulloh)
+[![Category](https://img.shields.io/badge/Category-Analysis-4FACFE?style=for-the-badge)](#)
+
+<p align="center">
+  <b>Designed for RF Planning, Radio Network Optimization, and GIS Professionals.</b><br>
+  Compare <i>Actual vs Proposed</i> configurations in real time with precision multi-arm rotation and live HUD readouts.
+</p>
+
+</div>
+
+---
+
+## 📖 Overview
+
+**Floating Compass Pro** is a powerful standalone floating overlay tool for QGIS designed for precise direction, azimuth, and sector analysis. Built from real-world Radio Network Planning & Optimization (RNPO) experience, it eliminates manual angle guesswork and speeds up spatial workflows.
+
+Whether you are configuring cell site azimuths, checking Inter-Sector Gaps (ISG), or analyzing antenna beam profiles, Floating Compass Pro provides an intuitive, high-precision visual engine directly over your QGIS canvas.
+
+---
+
+## ✨ Core Features
+
+- 🧭 **Independent Multi-Arm Rotation:** Support for 2 to 6 independent arms for full sector control.
+- 🎯 **Snap-to-Angle Precision:** Built-in $5^\circ$ snap intervals keep every sector angle accurate.
+- 🔄 **Live Actual vs. Proposed Groups:** Distinguish configurations instantly by custom colors, line styles, and visual arc highlights.
+- 📊 **Real-Time HUD with ISG Readout:** Instant Inter-Sector Gap (ISG) calculations directly on the canvas HUD.
+- 📡 **Vendor Beam Profiles:** Built-in support for Ericsson, Huawei, and generic antenna beam patterns.
+- 📏 **Ruler Mode & Canvas Markers:** Measure distance and azimuth directly on the workspace.
+- 🎨 **Full Visual Customization:** Adjustable opacity, SVG support, text effects, font sizing, and dark/light mode compatibility.
+- 🔐 **Integrated License Management:** Device-specific licensing system supporting individual users and enterprise tiers.
+
+---
+
+## 🛠️ Technical Specifications
+
+| Parameter | Specification |
+| :--- | :--- |
+| **Minimum QGIS Version** | QGIS 3.40+ |
+| **Category** | Analysis / GIS / RF Optimization |
+| **Tags** | `Compass`, `Azimuth`, `RF Planning`, `RF Optimization`, `HUD`, `Beam Profile` |
+| **Repository** | [erlrich/FloatingCompassPro](https://github.org/erlrich/FloatingCompassPro) |
+| **Issue Tracker** | [Report an Issue](https://github.org/erlrich/FloatingCompassPro/issues) |
+
+---
+
+## 🚀 Installation Guide
+
+### Option 1: Via Official / Custom Repository
+1. Open **QGIS** (`v3.40` or higher).
+2. Go to **Plugins** $\rightarrow$ **Manage and Install Plugins...**
+3. Search for **Floating Compass Pro**.
+4. Click **Install Plugin**.
+
+### Option 2: Manual Installation (.zip)
+1. Download the latest `FloatingCompassPro-v1.0.2.zip` from the [Releases](https://github.org/erlrich/FloatingCompassPro/releases) page.
+2. In QGIS, navigate to **Plugins** $\rightarrow$ **Manage and Install Plugins...** $\rightarrow$ **Install from ZIP**.
+3. Select the downloaded `.zip` file and click **Install Plugin**.
+
+---
+
+## 💳 Licensing & Support Tiers
+
+Floating Compass Pro operates under a device-based license system. Every tier unlocks the **full feature set** of the plugin, with tiers reflecting your level of support and feature prioritization:
+
+| Tier | Price (USD / IDR) | Benefits |
+| :--- | :---: | :--- |
+| **Bronze** *(Recommended)* | **$15** / Rp 200,000 | Basic License + Feature Updates |
+| **Silver** | **$30** / Rp 400,000 | Priority Support + 20% Future Discount |
+| **Gold** | **$50** / Rp 650,000 | Lifetime Discount + Priority Feature Requests |
+| **Platinum** | **$75** / Rp 1,000,000 | Supporter Badge + 1-on-1 Direct Consultation |
+| **Team (5 Seats)** | **$60** / Rp 800,000 | 5 Licenses with Silver Support (Save 20%) |
+
+👉 **Need a license?** Contact [achmad.amrulloh@gmail.com](mailto:achmad.amrulloh@gmail.com) or submit a request via Google Form.
+
+---
+
+## 📝 Changelog
+
+### `v1.0.2` (Latest)
+- ✨ Added License Management System.
+- 📡 Integrated Vendor Beam Profiles (Ericsson, Huawei, Generic).
+- 🎨 Added Group System, SVG Support, and Text Visual Effects.
+- 🎛️ Added Context Menu and HUD Real-Time Readout.
+- 🔄 Implemented Multi-Arm Mode ($2$ to $6$ arms).
+
+---
+
+## 👨‍💻 Author & Contact
+
+Developed with ❤️ by **Achmad Amrulloh**
+
+- **Email:** [achmad.amrulloh@gmail.com](mailto:achmad.amrulloh@gmail.com)
+- **LinkedIn:** [linkedin.com/in/achmad-amrulloh](https://linkedin.com/in/achmad-amrulloh)
+- **GitHub:** [@erlrich](https://github.org/erlrich)
+
+---
+
+<div align="center">
+  <sub>© 2026 Dinzo Floating Compass Pro. All rights reserved.</sub>
+</div>
