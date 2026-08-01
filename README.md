@@ -60,40 +60,26 @@ Whether you are configuring cell site azimuths, checking Inter-Sector Gaps (ISG)
 
 ---
 
-## 🎬 Video Demonstrations
-
-<div align="center">
+## 🎬 Video Demonstrations (GIF)
 
 ### Ruler Mode Demo
-<video width="600" controls>
-  <source src="videos/ruler_mode_demo.mp4" type="video/mp4">
-  Your browser does not support the video tag.
-</video>
+<img src="docs/images/ruler_mode_demo.gif" alt="Ruler Mode Demo" width="600">
 <br>
 <sub><i>Ruler Mode — Press L to activate, measure distance & place markers</i></sub>
 
 <br><br>
 
 ### Arm Rotation & Multi-Arm Demo
-<video width="600" controls>
-  <source src="videos/arm_rotation_example.mp4" type="video/mp4">
-  Your browser does not support the video tag.
-</video>
+<img src="docs/images/arm_rotation_example.gif" alt="Arm Rotation Demo" width="600">
 <br>
 <sub><i>Independent arm rotation in Multi-Arm Mode</i></sub>
 
 <br><br>
 
 ### Moving the Compass
-<video width="600" controls>
-  <source src="videos/center_movement_animation.mp4" type="video/mp4">
-  Your browser does not support the video tag.
-</video>
+<img src="docs/images/center_movement_animation.gif" alt="Center Movement Demo" width="600">
 <br>
 <sub><i>Drag the center to move Floating Compass anywhere on canvas</i></sub>
-
-</div>
-
 ---
 
 ## 🆚 Floating Compass Free vs Pro
