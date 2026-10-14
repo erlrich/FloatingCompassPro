@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🧭 Floating Compass Pro `v1.0.3`
+# 🧭 Floating Compass Pro
 
 ### *Professional On-Screen Azimuth & Directional Planning Tool for QGIS*
 
@@ -15,6 +15,16 @@
 </p>
 
 </div>
+
+---
+
+## 🆓 Try Free First
+
+Not sure yet? The **Free version** of Floating Compass is available on the official QGIS Plugin Repository — no license required.
+
+👉 **[Get Floating Compass (Free)](https://github.com/erlrich/FloatingCompass)**
+
+Compare features side-by-side before upgrading — no commitment required.
 
 ---
 
@@ -80,6 +90,7 @@ Whether you are configuring cell site azimuths, checking Inter-Sector Gaps (ISG)
 <img src="docs/images/center_movement_animation.gif" alt="Center Movement Demo" width="600">
 <br>
 <sub><i>Drag the center to move Floating Compass anywhere on canvas</i></sub>
+
 ---
 
 ## 🆚 Floating Compass Free vs Pro
@@ -105,7 +116,43 @@ Whether you are configuring cell site azimuths, checking Inter-Sector Gaps (ISG)
 | Priority Support | ❌ | ✅ |
 | Lifetime Updates | ❌ | ✅ |
 
-**👉 [Upgrade to Pro — Get Your License](https://forms.gle/dcfAnR8xEEPm5qF39)**
+---
+
+## 🚀 Get Floating Compass Pro
+
+Unlock the full feature set with an **annual subscription**.
+
+### Subscription Plans
+
+| Plan | Support Level |
+| :--- | :--- |
+| **Standard** | Individual license + Standard Support |
+| **Professional** | Individual license + Professional Support |
+| **Team — 5 Seats** | 5 annual Individual licenses for team use |
+
+> 📅 **Billing Cycle:** Annual subscription
+>
+> 👥 **Team packages** provide 5 seats. Each activated seat uses an Individual runtime license.
+>
+> 💙 Your subscription helps support future development, new features, and long-term maintenance.
+
+### How to Purchase
+
+👉 **[Get Floating Compass Pro License](https://aktivioo.com/product/floating-compass-pro/)**
+
+Full pricing and feature details are available on our store page.
+
+### Activation Steps
+
+1. Purchase Floating Compass Pro and receive the installer from Aktivioo.
+2. Install the plugin in QGIS.
+3. Open Floating Compass Pro. The License Required dialog will appear.
+4. Click **Copy ID** to copy your Machine ID.
+5. Submit your Machine ID through the provided form.
+6. The developer will process your request and generate your license.
+7. The license file will be sent to your registered email address.
+8. Open Floating Compass Pro → **Browse License File** → select the license file.
+9. The plugin will be activated after the license is successfully loaded.
 
 ---
 
@@ -122,21 +169,6 @@ Whether you are configuring cell site azimuths, checking Inter-Sector Gaps (ISG)
 
 ---
 
-## 🚀 What's New in Floating Compass Pro
-
-Floating Compass Pro is built on the foundation of the Free version, with **advanced features** designed for professionals:
-
-- 🔄 **Multi-Arm Mode** — Up to 6 independent arms with full rotation control
-- 📊 **Actual vs Proposed Group System** — Compare configurations side-by-side with custom colors and styles
-- 📡 **Vendor Beam Profiles** — Ericsson (AIR6449, AIR6488) and Huawei (AAU5613) profiles
-- 📋 **HUD with Live ISG** — Real-time Inter Sector Gap calculation
-- 📏 **Ruler Mode & Markers** — Measure distance and azimuth directly on canvas
-- 🎨 **Full Customization** — Colors, fonts, label placement, background shapes, and more
-- 🔐 **Priority Support** — Faster response times and feature requests
-- 💎 **Lifetime Updates** — All future updates included
-
----
-
 ## 🛠️ Technical Specifications
 
 | Parameter | Specification |
@@ -146,6 +178,7 @@ Floating Compass Pro is built on the foundation of the Free version, with **adva
 | **Tags** | `Compass`, `Azimuth`, `RF Planning`, `RF Optimization`, `HUD`, `Beam Profile` |
 | **Repository** | [erlrich/FloatingCompassPro](https://github.com/erlrich/FloatingCompassPro) |
 | **Issue Tracker** | [Report an Issue](https://github.com/erlrich/FloatingCompassPro/issues) |
+| **Free Version** | [erlrich/FloatingCompass](https://github.com/erlrich/FloatingCompass) |
 
 ---
 
@@ -166,17 +199,23 @@ Floating Compass Pro is built on the foundation of the Free version, with **adva
 
 ## 💳 Licensing & Support Tiers
 
-Floating Compass Pro operates under a device-based license system. Every tier unlocks the **full feature set** of the plugin, with tiers reflecting your level of support and feature prioritization:
+Floating Compass Pro operates under a device-based **annual subscription**. Every tier unlocks the **full feature set** of the plugin — tiers reflect your level of **support** and **feature prioritization**.
 
-| Tier | Price (USD / IDR) | Benefits |
-| :--- | :---: | :--- |
-| **🥉 Bronze** | **$15** / Rp 200,000 | Basic License + Feature Updates |
-| **🥈 Silver** | **$30** / Rp 400,000 | Priority Support + 20% Future Discount |
-| **🥇 Gold** | **$50** / Rp 650,000 | Lifetime Discount + Priority Feature Requests |
-| **💎 Platinum** | **$75** / Rp 1,000,000 | Supporter Badge + 1-on-1 Direct Consultation |
-| **👥 Team (5 Seats)** | **$60** / Rp 800,000 | 5 Licenses with Silver Support (Save 20%) |
+| Tier | Benefits |
+| :--- | :--- |
+| **Standard** | Individual license + Standard Support |
+| **Professional** | Individual license + Professional Support |
+| **Team (5 Seats)** | 5 annual Individual licenses for team use |
 
-👉 **Need a license?** Contact [achmad.amrulloh@gmail.com](mailto:achmad.amrulloh@gmail.com) or submit a request via Google Form.
+> 📅 **Billing:** Annual subscription
+>
+> 👥 **Team packages** provide 5 seats. Each activated seat uses an Individual runtime license.
+>
+> 💙 Your subscription helps support future development, new features, and long-term maintenance.
+
+👉 **Get your license:** [aktivioo.com/product/floating-compass-pro/](https://aktivioo.com/product/floating-compass-pro/)
+
+For support: [achmad.amrulloh@gmail.com](mailto:achmad.amrulloh@gmail.com)
 
 ---
 
